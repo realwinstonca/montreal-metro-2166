@@ -1,0 +1,28 @@
+Grand Montréal • Horizon 2166
+Proprietary software notice
+
+Copyright (c) 2026 realwinstonca. All rights reserved.
+
+The copyright holder reserves exclusive use of the original software in this
+project. No license is granted to anyone else to copy, use, modify, adapt,
+redistribute, sublicense, sell, host, or create derivative works from the
+source code or the built software, in whole or in part, for commercial or
+noncommercial purposes, without the holder's prior written permission.
+
+Visitors may interact with the official hosted planner in a web browser.
+This permits only the browser operations necessary for that interaction
+and grants no right to reuse the code or deploy another copy of the site.
+
+This notice does not limit rights that applicable law makes non-waivable,
+rights separately granted under the hosting platform's terms, or rights
+in third-party material under its own license.
+
+Data attribution
+
+The planner adapts 2026 GTFS schedule data from the Société de transport
+de Montréal (STM) to estimate running times, separating modelled station
+dwell time. STM data remains available under Creative Commons Attribution
+4.0 International. This independent project is not endorsed by the STM.
+
+https://www.stm.info/a-propos/documents-donnees/donnees-ouvertes
+https://creativecommons.org/licenses/by/4.0/
